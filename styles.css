@@ -140,6 +140,10 @@ legend { color: var(--muted); font-size: 13px; padding: 0 4px; }
 .gate-msg:empty, .form-msg:empty, .sheet-msg:empty, .dlg-msg:empty { display: none; }
 .gate-msg.ok { color: var(--good); }
 .gate-links { display: flex; flex-wrap: wrap; justify-content: space-between; margin-top: 6px; }
+.install-tip { background: var(--card); border-radius: 14px; padding: 12px 14px; margin: 14px 0; box-shadow: inset 4px 0 0 var(--tip); }
+.install-tip ol { margin: 8px 0 4px; padding-left: 20px; }
+.install-tip li { margin: 6px 0; }
+.install-tip p { margin: 6px 0 0; }
 
 /* Shell */
 .topbar {

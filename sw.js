@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'mymoney-v1.0.0';
+const CACHE = 'mymoney-v1.0.1';
 const SHELL = [
   './',
   'index.html',

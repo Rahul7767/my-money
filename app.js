@@ -1,5 +1,5 @@
 (function(){'use strict';
-const APP_VERSION='1.0.0';
+const APP_VERSION='1.0.1';
 const VAULT_KEY='mymoney.vault.v1';
 const KBD_KEY='mymoney.kbd';
 const KDF_ITER=600000;
@@ -405,9 +405,23 @@ function pinInput(name,label,auto){
 function kbdLink(){return '<button type="button" class="link" data-act="kbd">'+(ui.kbd==='num'?'Use letters (ABC)':'Use numbers (123)')+'</button>';}
 function gateLink(mode,label){return '<button type="button" class="link" data-act="gate" data-arg="'+mode+'">'+esc(label)+'</button>';}
 function hasVault(){return readVault().status!=='none';}
+const IS_IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const IS_ANDROID=/Android/.test(navigator.userAgent);
+function isInstalled(){try{return navigator.standalone===true||['standalone','fullscreen','minimal-ui'].some(m=>matchMedia('(display-mode: '+m+')').matches);}catch(e){return false;}}
+// iPhone keeps browser data and home screen app data apart, so setting up in the browser would strand the data there.
+function installTip(){
+ if(IS_IOS)return '<div class="install-tip" role="note"><strong>Install it first</strong><ol>'+
+  '<li>Tap Share. If you do not see it, tap the 3 dots next to the address bar, then Share.</li>'+
+  '<li>Scroll down, tap Add to Home Screen, then tap Add.</li>'+
+  '<li>Open My Money from the new icon and set your PIN there.</li></ol>'+
+  '<p class="muted small">The browser and the icon keep separate data, so set it up from the icon, not here.</p></div>';
+ return '<div class="install-tip" role="note"><strong>Tip: install it first</strong>'+
+  '<p>In Chrome tap the 3 dots menu, then Install app (on some phones: Add to Home screen). Then open My Money from the new icon.</p></div>';}
 function renderGate(){
  const g=ui.gate;let body='';
- if(g==='setup')body='<p class="muted">Set a PIN or passphrase to lock your data. At least 6 characters. Longer, with letters, is safer.</p>'+
+ const tip=g==='setup'&&(IS_IOS||IS_ANDROID)&&!isInstalled();
+ if(tip&&IS_IOS&&!ui.setupHere)body=installTip()+'<div class="gate-links"><button type="button" class="link" data-act="setup-here">Set it up here instead</button></div>';
+ else if(g==='setup')body=(tip&&IS_ANDROID?installTip():'')+'<p class="muted">Set a PIN or passphrase to lock your data. At least 6 characters. Longer, with letters, is safer.</p>'+
   '<form data-form="setup" novalidate>'+pinInput('pin','New PIN','new-password')+pinInput('pin2','Type it again','new-password')+
   '<label class="check"><input type="checkbox" name="ack" required><span>I understand: if I forget this PIN, my data cannot be recovered. I will keep backups.</span></label>'+
   '<button class="btn primary block" type="submit">Start</button></form>'+
@@ -750,6 +764,7 @@ document.addEventListener('click',e=>{
  const act=el.dataset.act,arg=el.dataset.arg;ui.lastActive=Date.now();
  if(act==='kbd')return setKbd();
  if(act==='gate'){ui.gate=arg;ui.gateMsg='';ui.gateOk=false;return render();}
+ if(act==='setup-here'){ui.setupHere=true;return render();}
  if(!state)return;
  switch(act){
   case 'tab':setTab(arg);break;
