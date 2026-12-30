@@ -1,0 +1,211 @@
+MY MONEY: YOUR PRIVATE MONEY TRACKER
+How to put it on your phone and use it (version 1.0.0)
+
+
+READ THIS FIRST
+===============
+* Do all of this on your PERSONAL phone with your PERSONAL GitHub and Google
+  accounts. Never on a work laptop or a work account.
+* Your money numbers are never uploaded anywhere. They stay on your phone,
+  locked with your PIN. GitHub only holds the app's code, which has no
+  personal data in it.
+* If you forget your PIN, nobody can recover your data. Keep a backup every
+  month and keep your PIN safe.
+
+
+WHAT IS IN THE ZIP
+==================
+The app (9 files):
+  index.html, app.js, styles.css, sw.js, manifest.webmanifest,
+  icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png
+Plus this guide.
+
+
+STEP 1. PUT THE APP ONLINE (FREE, ABOUT 10 MINUTES, ONE TIME ONLY)
+==================================================================
+Your phone needs a web address to install the app from. GitHub Pages gives
+you one for free. This is easiest on a personal computer. On a phone, if you
+do not see the buttons named below, switch to the desktop view first:
+  Android Chrome: 3 dots menu > Desktop site.
+  iPhone Safari: menu button on the left of the address bar >
+  Request Desktop Website (on some iOS versions it is under More).
+
+1. Unzip My_Money_App.zip.
+     Android: open the Files app, tap the zip, tap Extract.
+     iPhone: open the Files app and tap the zip once.
+     Computer: right-click the zip > Extract All.
+2. Go to github.com and sign in with your personal account
+   (or tap Sign up, it is free).
+3. Tap the + at the top right > New repository.
+     Repository name: my-money
+     Choose Public. Free GitHub Pages needs Public. It only holds the code,
+     never your numbers.
+     Turn on "Add README" (on some screens it is a tick box called
+     "Add a README file").
+     Tap Create repository.
+4. In the new repository tap Add file > Upload files > choose your files.
+     Pick all the files from the unzipped folder.
+     iPhone: tap Choose Files, open the My_Money_App folder, tap Select,
+     tick every file, tap Open.
+     The files must sit at the top level, not inside a folder.
+     Tap Commit changes.
+5. Tap Settings (top of the repository) > Pages (left side).
+     Source: Deploy from a branch
+     Branch: main, folder: / (root)
+     Tap Save.
+6. Wait 1 or 2 minutes, then refresh the page. At the top you will see
+   "Your site is live at" with a link ending in .github.io/my-money/
+   That is your app's address. Save it in your phone notes.
+
+
+STEP 2. INSTALL IT ON YOUR PHONE
+================================
+Android (Chrome):
+  1. Open your link in Chrome.
+  2. Tap the 3 dots menu (top right) > Install app.
+     On some phones it says Add to Home screen.
+  3. Tap Install. The My Money icon now sits with your other apps.
+
+iPhone (Safari):
+  1. Open your link in Safari.
+  2. Tap the Share button (square with an arrow). On newer iOS versions,
+     tap the 3 dots next to the address bar first, then Share.
+  3. Scroll down and tap Add to Home Screen. If it is missing, tap Edit
+     Actions at the bottom and add it.
+  4. If you see "Open as Web App", keep it on. Tap Add.
+  5. Close Safari and open My Money from the new icon. Do the first start
+     (Step 3) there, not in Safari. Safari and the icon keep separate data.
+
+From now on always open it from the icon. It works with no internet too.
+Prices update when you are back online.
+
+
+STEP 3. FIRST START
+===================
+1. Set a PIN of at least 6 characters. Longer, with letters, is safer.
+   Tap "Use letters (ABC)" under the box for a letter keyboard.
+   Also save the PIN in your password manager or on paper kept at home.
+2. Tick the box that says a forgotten PIN means the data is lost.
+   Tap Start.
+3. Want to look around first? Tap "Try with sample data".
+   When done, tap "Remove sample" at the top before adding your own.
+4. Go to More > Settings:
+     Monthly spending: rent, food, bills, EMIs. Used for the emergency
+     fund check.
+     Emergency fund size: 6 months of spending is a common rule.
+     Target split: how you want your money spread between Cash, Safe
+     savings, Market and Gold. It must add up to 100%.
+     Auto-lock: how fast the app locks after you leave it.
+   Tap Save settings.
+
+
+STEP 4. ADD YOUR MONEY, ONE ITEM AT A TIME
+==========================================
+Tap "+ Add" and pick the type. Where to find each number:
+
+* Bank / savings account: the balance in your bank app.
+* PPF, Sukanya Samriddhi (SSY), FD / RD, NSC / post office scheme:
+  the balance and its date from the passbook or the bank or post office app.
+  The app adds interest by itself from that date. Correct it from the
+  passbook once a year.
+* EPF / VPF: the EPFO passbook or the UMANG app.
+* LIC / insurance policy: the SURRENDER VALUE (what you would get if you
+  stopped today) from the LIC app or branch. Not the sum assured.
+* Sovereign Gold Bond (SGB): the grams you hold, from your bank, demat or
+  RBI Retail Direct statement. The value follows the gold rate.
+* Mutual fund / ETF, and Gold ETF / gold fund: search the name and pick the
+  exact plan shown in your CAS (Direct or Regular, Growth or IDCW), then
+  type the units. The price updates by itself.
+  If a yellow note says the last price is old, that plan may be closed or
+  merged. Tap Change and pick the right one.
+* Share (stock): number of shares and today's price. Update the price now
+  and then.
+* NPS: the current value from the NPS app or statement.
+* Something else: anything else. Pick which group it belongs to.
+
+TIP: to see all your funds and shares in one place, download your free CAS
+(Consolidated Account Statement) from the CAMS, KFintech, NSDL or CDSL
+website.
+
+PAYMENT REMINDERS: while adding an item, fill in "Payment reminder"
+(Amount, Next due date, Repeats). The Dues tab then shows what is coming
+up. After you pay, tap Mark paid and it moves to the next date. Good for
+PPF and SSY deposits (by the 5th of the month), LIC premiums and SIPs.
+
+
+WHAT EACH TAB SHOWS
+===================
+Home:     your total, how it is spread, and simple check cards
+          (emergency fund, target split, payments due, values that need
+          updating).
+Holdings: every item in its group, with gain or loss if you entered the
+          money you put in. Tap an item to edit or delete it.
+Dues:     payments coming up, overdue payments and maturity dates.
+Trend:    save your total once a month and watch it grow on a chart.
+More:     settings, prices, backup, PIN, help.
+
+
+STEP 5. YOUR MONTHLY 10-MINUTE ROUTINE
+======================================
+1. Open the app. Prices update by themselves.
+2. Update your bank balance and anything else that changed.
+3. Pay what is due, then tap Mark paid in Dues.
+4. Go to Trend and tap "Update this month's total".
+5. Go to More and tap "Make a backup".
+
+
+STEP 6. BACKUP (EVERY MONTH)
+============================
+1. More > Make a backup.
+2. Your phone's share menu opens. Save the file to your PERSONAL Google Drive:
+     Android: pick Drive, check it shows your personal account, tap Save.
+     iPhone: pick Save to Files > Google Drive (needs the Google Drive app).
+   If no share menu opens, the file goes to Downloads. Upload it to Drive
+   from there.
+3. The file is called my-money-backup- followed by the date. It is locked
+   with the PIN you had that day. Even so, do not send it on WhatsApp or
+   email.
+
+
+RESTORE, OR MOVE TO A NEW PHONE
+===============================
+New phone: open your link, install the app (Step 2), then on the first
+screen tap "Restore from a backup". Pick your latest backup from Drive and
+type the PIN you had when you made it. That PIN now opens the app.
+
+Same phone: More > Restore a backup. Pick the file and type the PIN of that
+backup. Your current PIN stays the same.
+
+
+IF YOU FORGET YOUR PIN
+======================
+Nobody can open the data. There is no reset.
+On the lock screen tap "Forgot PIN?", type ERASE and start again. Then
+restore your latest backup (you need the PIN you used for that backup).
+
+
+STAYING SAFE
+============
+* Keep your phone's own screen lock on.
+* Your data lives inside the browser on this phone. Clearing the browser's
+  data for your app link deletes it. Always have a recent backup.
+* iPhone: always open the app from the home screen icon, not from Safari.
+* The check cards on Home are simple fixed rules: emergency fund first,
+  then your target split, plus due dates. They do not predict markets.
+  For personal advice, use a SEBI registered investment adviser (RIA) who
+  charges a fee. Avoid tip groups.
+* Prices come from mfapi.in (fund NAVs) and goldprice.earth (gold rate).
+  Only fund codes are sent, never your amounts. If a price stops updating,
+  type it yourself: tick "I'll type the price myself" on that item, or type
+  the gold rate in More > Prices (the IBJA 999 rate from ibjarates.com).
+
+
+UPDATING THE APP LATER
+======================
+If you get a newer version:
+1. Make a backup first.
+2. In your my-money repository on GitHub: Add file > Upload files, pick the
+   new files (same names) and tap Commit changes.
+3. Wait 2 minutes. Close the app fully and open it again, twice. It picks up
+   the new version. Your data stays, because it lives on your phone, not on
+   GitHub.
